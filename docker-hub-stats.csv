@@ -7245,3 +7245,12 @@ date,image_name,pull_count
 2026-12-17,polaris,1859
 2026-12-17,neo4j,1949
 2026-12-17,fluentd-elasticsearch,1890
+2026-12-18,data-caterer,13958
+2026-12-18,duckdb,484957
+2026-12-18,dse-server,2076
+2026-12-18,dse-base,574
+2026-12-18,unitycatalog,12641
+2026-12-18,maestro,2021
+2026-12-18,polaris,1859
+2026-12-18,neo4j,1949
+2026-12-18,fluentd-elasticsearch,1890
