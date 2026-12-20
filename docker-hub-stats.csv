@@ -7263,3 +7263,12 @@ date,image_name,pull_count
 2026-12-19,polaris,1860
 2026-12-19,neo4j,1950
 2026-12-19,fluentd-elasticsearch,1891
+2026-12-20,data-caterer,13960
+2026-12-20,duckdb,487136
+2026-12-20,dse-server,2078
+2026-12-20,dse-base,574
+2026-12-20,unitycatalog,12643
+2026-12-20,maestro,2023
+2026-12-20,polaris,1861
+2026-12-20,neo4j,1951
+2026-12-20,fluentd-elasticsearch,1892
