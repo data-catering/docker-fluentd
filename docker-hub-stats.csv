@@ -7308,3 +7308,12 @@ date,image_name,pull_count
 2026-12-24,polaris,1864
 2026-12-24,neo4j,1954
 2026-12-24,fluentd-elasticsearch,1895
+2026-12-25,data-caterer,13971
+2026-12-25,duckdb,495315
+2026-12-25,dse-server,2083
+2026-12-25,dse-base,586
+2026-12-25,unitycatalog,12647
+2026-12-25,maestro,2027
+2026-12-25,polaris,1865
+2026-12-25,neo4j,1955
+2026-12-25,fluentd-elasticsearch,1898
