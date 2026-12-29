@@ -7344,3 +7344,12 @@ date,image_name,pull_count
 2026-12-28,polaris,1868
 2026-12-28,neo4j,1958
 2026-12-28,fluentd-elasticsearch,1913
+2026-12-29,data-caterer,13996
+2026-12-29,duckdb,496230
+2026-12-29,dse-server,2087
+2026-12-29,dse-base,586
+2026-12-29,unitycatalog,12659
+2026-12-29,maestro,2031
+2026-12-29,polaris,1869
+2026-12-29,neo4j,1959
+2026-12-29,fluentd-elasticsearch,1914
